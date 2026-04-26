@@ -10,17 +10,14 @@ import img5 from "../assets/Icon Container (13).png"
 import img6 from "../assets/Icon (37).png"
 import { createTheme } from '@mui/material/styles';
 import Card from '../Card/Card';
-import UseCase from '../usecase/UseCase';
 import Featurs from '../Featurs/Featurs';
 import Frequently from '../Frequently/Frequently';
 import Testimonials from '../Testimonials/Testimonials';
 import Crud from '../Crud/Crud';
+import UseComa from '../UseCase/UseComa';
 
-const theme = createTheme({
-  typography: {
-    fontFamily: 'Lexend',
-  },
-});
+
+
 export default function Content() {
      const { t, i18n } = useTranslation();
      
@@ -153,7 +150,7 @@ export default function Content() {
     <Typography sx={{fontSize:{lg:"48px",xs:"38px"}, textAlign:{lg:"start",xs:'center'}, color:"#CAFF33", fontWeight:"500", lineHeight:"150%", marginTop:{lg:"150px",xs:"100px"}}} variant='h1'>{t("text32")}</Typography>
     <Typography sx={{fontSize:{lg:"16px",xs:"14px"}, textAlign:{lg:"start",xs:'center'}, color:"#B3B3B3", fontWeight:"300", lineHeight:"150%", marginTop:"10px"}} variant='h1'>{t("text33")}</Typography>
 
-<UseCase/>
+<UseComa/>
 <Box sx={{width:{lg:"1030px",xs:"100%"}, marginTop:{lg:"150px",xs:"60px"}}}>
     <Typography sx={{fontSize:{lg:"48px",xs:"38px"}, textAlign:{lg:"start",xs:'center'}, color:"#FFFFFF", fontWeight:"500", lineHeight:"150%"}} variant='h1'>{t("text21")} <span className='text-[#CAFF33]'>{t("text53")}</span></Typography>
     <Typography sx={{fontSize:{lg:"17px",xs:"14px"}, textAlign:{lg:"start",xs:'center'}, color:"#B3B3B3", marginTop:"10px", fontWeight:"300", lineHeight:"150%"}} variant='h1'>{t("text54")}</Typography>

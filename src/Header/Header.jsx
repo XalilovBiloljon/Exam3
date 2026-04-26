@@ -7,11 +7,11 @@ import logo from "../assets/Logo (17).png";
 export default function Header() {
   const { t, i18n } = useTranslation();
   
-  // Ҳолат барои интихоби забон
+
   const [anchorEl, setAnchorEl] = useState(null);
   const openLang = Boolean(anchorEl);
 
-  // Ҳолат барои Drawer (менюи мобилӣ)
+ 
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleLangClick = (event) => setAnchorEl(event.currentTarget);
@@ -52,7 +52,7 @@ export default function Header() {
       }}>
         <img src={logo} alt="logo" style={{ height: '30px' }} />
 
-        {/* Desktop Navigation */}
+        
         <Box sx={{ display: { lg: "flex", xs: "none" }, gap: "25px", alignItems: "center" }}>
           {navItems.map((item) => (
             <Typography key={item} sx={{ fontSize: "14px", color: "#FFFFFF", fontWeight: "400", cursor: "pointer", '&:hover': { color: '#CAFF33' } }}>
@@ -63,7 +63,7 @@ export default function Header() {
 
         <Box sx={{ gap: "20px", display: "flex", alignItems: "center" }}>
           
-          {/* Language Switcher (Ҳам дар Desktop ва ҳам дар Mobile мемонад) */}
+     
           <Box>
             <Button
               onClick={handleLangClick}
@@ -102,7 +102,7 @@ export default function Header() {
             </Menu>
           </Box>
 
-          {/* Desktop Login/SignUp */}
+       
           <Box sx={{ display: { lg: "flex", xs: "none" }, alignItems: "center", gap: "20px" }}>
             <Typography sx={{ fontSize: "14px", color: "#FFFFFF", cursor: "pointer" }}>{t("SignUp")}</Typography>
             <Button sx={{
@@ -113,7 +113,7 @@ export default function Header() {
             </Button>
           </Box>
 
-          {/* Mobile Menu Button (Дар телефон ба ҷои Login пайдо мешавад) */}
+          
           <IconButton 
             onClick={toggleDrawer(true)}
             sx={{ display: { lg: "none", xs: "flex" }, color: "#CAFF33" }}
@@ -123,7 +123,7 @@ export default function Header() {
         </Box>
       </Box>
 
-      {/* --- MOBILE DRAWER --- */}
+      
    <Drawer
   anchor="right"
   open={mobileOpen}
@@ -131,15 +131,15 @@ export default function Header() {
   SlotProps={{
     backdrop: {
       sx: {
-        backgroundColor: 'rgba(0, 0, 0, 0.8)', // Заминаи пушти менюро боз ҳам тиратар кардем
-        backdropFilter: 'blur(6px)', // Эффекти хира (blur) барои диққати бештар ба меню
+        backgroundColor: 'rgba(0, 0, 0, 0.8)', 
+        backdropFilter: 'blur(6px)', 
       },
     },
   }}
   PaperProps={{
     sx: {
       width: { xs: '75%', sm: '60%', md: '50%' },
-      backgroundColor: '#1A1A1A', // РАНГИ АСОСӢ КИ ХОСТЕД
+      backgroundColor: '#1A1A1A', 
       backgroundImage: 'radial-gradient(circle at 100% 0%, rgba(202, 255, 51, 0.08) 0%, transparent 40%)', 
       color: '#FFFFFF',
       padding: '40px 24px',

@@ -10,7 +10,7 @@ import img6 from "../assets/Icon Container (22).png"
 import img7 from "../assets/Icon Container (23).png"
 import img8 from "../assets/Icon Container (24).png"
 
-export default function UseCase() {
+export default function UseComa() {
     const { t, i18n } = useTranslation();
   return (
    <>
